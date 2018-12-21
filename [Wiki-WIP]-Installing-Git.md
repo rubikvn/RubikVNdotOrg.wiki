@@ -1,5 +1,3 @@
-# Installing Git
-
 Since Git installation on Linux and MacOS is pretty straightforward, this guide will focus more on Windows installation. We want to get some of the setup scripts for this repo working, and that requires specific configurations. Mostly because the writer of this Wiki doesn't know how Windows work. Unfortunately.
 
 Choose one of the followings based on your Operating Systems:
