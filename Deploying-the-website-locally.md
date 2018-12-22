@@ -49,4 +49,12 @@ docker-compose restart
 
 ## Visit the website
 
-Open your favorite web browser and go to `localhost:8000/`, you will see the home page of RubikVN (psst: at the moment it's quite lame). Please note that some function may not be behaving as expected because you have not populated the database, such as login via OAuth.
+Open your favorite web browser and go to `localhost:8000/`, you will see the home page of RubikVN (psst: at the moment it's quite lame). Please note that some function may not be behaving as expected because you have not populated the database, such as login via OAuth. 
+
+## Login
+
+When the database is empty, Results page is accessible but it won't return any valuable information. Meanwhile login will not even work at all due to a foreign key constraint in the database. Check our Wiki on [Importing WCA database](https://github.com/RubikVN/RubikVNdotOrg/wiki/Importing-WCA-database) for a resolution.
+
+After the database has been imported. Go to the home page and click Login at the top right corner. You will be redirected to WCA staging website. We are using the subdomain https://staging.worldcubeassociation.org instead of www for development. The models used for both domains are the same so we can safely use the former for testing.
+
+When you're prompted to log in, read the hint above the submit button. **Your normal username and password will not work there**. After logging in to WCA website, simply authorize the application (which is our site) and you will be redirected back to RubikVN, with your status now changed to logged in.
