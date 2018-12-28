@@ -10,7 +10,8 @@ This Wiki contains some useful facts about our repository, general guidelines, a
 ## Useful commands
 Everything in `<>` is to be replaced.
 
-- Bash shell (commands may be different in other shell):
+### Bash shell
+Note that commands may be different in other shell, like Powershell for example.
 ```bash
 cd <path-name>                 # Change directory
 mkdir <dir-name>               # Create a new directory called "dir-name"
@@ -22,7 +23,8 @@ rm <filename>                  # Remove file, for folder you can do "rm -r <fold
 # For most commands, you can also type "<command-name> --help" to see how they can be used.
 ```
 
-- Docker commands, make sure you have navigated inside RubikVNdotOrg on your computer for some commands to work:
+### Docker commands
+Make sure you have navigated inside RubikVNdotOrg on your computer for some commands to work:
 ```bash
 docker-compose up -d db        # Run the MySQL container
 docker-compose up -d web       # Run the Django container
