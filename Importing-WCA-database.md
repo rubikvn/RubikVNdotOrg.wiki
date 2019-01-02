@@ -56,7 +56,7 @@ docker-compose up -d db
 docker cp <path-to-downloaded-file>/rubikvn_init.sql rbvn_mysql_database:/root
 docker-compose exec db /bin/bash -c "mysql -e 'DROP DATABASE IF EXISTS rubikvn'"
 dokcer-compose exec db /bin/bash -c "mysql -r 'CREATE DATABASE rubikvn'"
-docker-compose exec db /bin/bash -c "mysql -u root --default-character-set=utf8mb4 rubikvn < /root/rubikvn_comp307.sql"
+docker-compose exec db /bin/bash -c "mysql -u root --default-character-set=utf8mb4 rubikvn < /root/rubikvn_init.sql"
 docker-compose run web python manage.py migrate
 docker-compose up -d
 ```
